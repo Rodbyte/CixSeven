@@ -1,0 +1,65 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+:root{
+    --isa:#0077ff;
+    --rod:#333;
+    --max:Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+}
+.container{
+    display: flex;
+    justify-content: column;
+    align-items: center;
+    flex-direction: column;
+    height: 100vh;
+}
+#logoytpe-cix{
+    margin-top: 20px;
+    box-shadow: #0077ff 0px 0px 10px;
+    border-radius: 100%;
+}
+
+#tittle-cix-eventos{
+    margin-top: 20px;
+    margin-bottom: 20px;
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+
+}
+#tittle-cix-eventos h1{ 
+    font-family:var(--max);
+    font-size: 4rem;
+}
+
+#eventos-tittle{
+    color: var(--isa);
+}
+#contenido-x h2{
+    font-family: var(--max);
+    font-size: 2 rem;
+    color: #333;
+
+}
+#formulario-inicio-sesion{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+    margin-top: 20px;
+}
+#formulario-inicio-sesion label {
+    font-family: 'Times New Roman', Times, serif;
+    font-size: large;
+}
+#formulario-inicio-sesion h1 {
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+    font-size: larger;
+    color:var(--isa);
+}
+
